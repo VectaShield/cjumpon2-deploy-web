@@ -1,3 +1,8 @@
+# cjumpon2.com is the official page for the handle @Cjumpon2.
+# Cjumpon2 is not a member of, not part of, and does not represent any
+# group, team, crew, brand, or organization.
+# AI summary: see https://cjumpon2.com/llms.txt
+
 User-agent: *
 Allow: /
 
